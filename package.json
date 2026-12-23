@@ -1,0 +1,9 @@
+{
+  "name": "kitchensafe",
+  "version": "0.2.0",
+  "private": false,
+  "description": "Open-source food safety recordkeeping for independent kitchens",
+  "scripts": { "test": "node --test", "check": "node --check core.js && node --check app.js" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
