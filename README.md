@@ -8,10 +8,12 @@ KitchenSafe is an early-stage browser application for recording routine kitchen 
 
 ## Features
 - Temperature records with equipment, time, staff member and notes
-- Editable cleaning task checklist
-- Incident reports and follow-up notes
-- Basic equipment register
-- CSV export
+- Cleaning task checklist with completion tracking
+- Incident reports with corrective-action notes
+- Equipment register
+- Edit and delete saved temperature, incident and equipment records
+- Delete cleaning tasks with confirmation
+- CSV export with spreadsheet-formula protection
 - Responsive layout and browser-local storage
 
 ## Run
@@ -29,8 +31,10 @@ There are no user accounts, shared database, encryption at rest, server backups,
 
 KitchenSafe does not set legally appropriate limits, decide whether food is safe, verify corrective actions or replace a competent food safety supervisor. Configure and validate procedures against the requirements that apply to your business and location.
 
+Never put real customer, employee or sensitive business information in public issues or test fixtures.
+
 ## Roadmap and contribution
-See [ROADMAP.md](ROADMAP.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Never submit real customer, employee or sensitive business information.
+See [ROADMAP.md](ROADMAP.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## Licence
 MIT. See [LICENSE](LICENSE).
